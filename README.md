@@ -46,6 +46,8 @@ The site is a Cloudflare Worker that serves only static assets (`wrangler.toml`)
 (via `git archive`, which stamps the version shown in the header subtitle from
 `git describe --tags`). Files listed in `.assetsignore` (tests, tools, this
 README, desktop) are not uploaded.
+GitHub Pages also deploys those static assets on pushes to `main` at
+https://oliverladd1-lab.github.io/F1/.
 
 ### Desktop apps (web-thin)
 
